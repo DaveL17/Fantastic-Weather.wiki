@@ -1,6 +1,6 @@
 **_Privacy Statement_**  
 
-The WUnderground7 plugin does not collect or remotely maintain any user 
+The Fantastic Weather plugin does not collect or remotely maintain any user 
 information. Any user information is maintained locally on the users' 
 machine. 
 

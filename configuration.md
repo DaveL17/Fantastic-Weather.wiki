@@ -6,18 +6,18 @@ each of these in turn.
 ![Plugin Configuration Dialog](img/img_pluginConfigDialog.png)
 
 - *Plugin Settings*  
-Wunderground 7 Plugin Settings control the main aspects of plugin functionality. There are only two 
+Fantastic Weather Plugin Settings control the main aspects of plugin functionality. There are only two 
 main plugin settings: the API Key and Language Preference. The API key is obtained from WU directly, 
 through its developer portal. Users must obtain their own key, and enter it into the API Key textfield. 
 Users should apply as well as a daily limit apply. More on that later.) I strongly encourage users of 
 the plugin to subscribe to WU’s general weather service. This subscription is only US$10 per year and 
 provides some support to WU for their great service and hopefully helps to keep the service alive. 
 Users should also select their preferred language setting. Language is an API setting; the 
-Wunderground 7 Plugin does not implement languages on its own—all plugin menus, settings and device 
+Fantastic Weather Plugin does not implement languages on its own—all plugin menus, settings and device 
 states are in English—the setting only affects the WU data returned.
 
 - *Download Settings*  
-Wunderground 7 Plugin Download Settings control how often the plugin reaches out for new data and the 
+Fantastic Weather Plugin Download Settings control how often the plugin reaches out for new data and the 
 total number of data downloads per day that are allowed. The Interval Setting controls how frequently 
 new data are requested. The default is every 15 minutes; however, users may want to download 
 information more or less frequently. The maximum number of downloads per day under the free plan is 
@@ -40,7 +40,7 @@ Interface (UI). There is one UI setting for humidity. Changing these values does
 underlying value of the data; it only affects how the data are displayed.
 
 - *Alert Logging*  
-The alert logging settings control whether the Wunderground 7 plugin will print out severe weather 
+The alert logging settings control whether the Fantastic Weather plugin will print out severe weather 
 alerts to the Indigo Log. There are two alert logging settings. The Log Active Alert Messages setting 
 controls whether severe weather alerts are written to the log. Checking the box will display alerts in 
 the log. The Hide “No Alert” messages setting will suppress log messages when there are no active 

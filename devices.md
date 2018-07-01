@@ -1,16 +1,16 @@
-Wunderground 7 devices are where most of the plugin’s magic happens and 
+Fantastic Weather devices are where most of the plugin’s magic happens and 
 there are myriad device types that the plugin supports. Each weather 
 device type has a custom-tailored configuration dialog that contains 
 settings specific to the implementation for that individual type of 
 device. As usual, we start by creating a new Indigo device, selecting 
-Wunderground 7 as the Device Type. Next, select the Device Model 
+Fantastic Weather as the Device Type. Next, select the Device Model 
 drop-down menu and the list of currently supported devices will appear. 
 The list of devices is arranged alphabetically. Once you have selected 
 the appropriate device type, you should select Edit Device Settings… 
 Selecting the Edit Device Settings… button will cause the device’s 
 custom-tailored configuration dialog to appear. The available options 
 will vary based on the type of device selected. The following devices 
-are presently supported within the Wunderground 7 Plugin
+are presently supported within the Fantastic Weather Plugin
 
 ![Weather Device Configuration Dialog](img/img_weatherDeviceConfigDialog.png)
 

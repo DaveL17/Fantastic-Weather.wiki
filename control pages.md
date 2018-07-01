@@ -1,6 +1,6 @@
-#### Using Custom Control Page Images with the WUnderground Plugin
+#### Using Custom Control Page Images with the Fantastic Weather Plugin
 
-The WUnderground plugin provides a facility to use weather-based icons on control pages. It provides 
+The Fantastic Weather plugin provides a facility to use weather-based icons on control pages. It provides 
 several device states that are designed to help with displaying weather-based icons:
 
 - *Current Conditions  - Icon (Day/Night)*  
@@ -20,11 +20,11 @@ These icons are linked to the current forecast for today and for the next 3 days
 based on the forecast, but will not vary based on daytime or nighttime.
 
 - *Forecast Device Icons  - (Hour 1, Hour 2, Hour 3...)*  
-These icons are linked to the 24 individual 1-hour forecast states within the WUnderground Hourly 
+These icons are linked to the 24 individual 1-hour forecast states within the Fantastic Weather Hourly 
 Forecast Device. These icons do not presently vary based on whether it's daytime or nighttime.
 
 You must provide the icons (the picture files) that will be displayed. Indigo does not ship with 
-images structured for the WUnderground plugin.
+images structured for the Fantastic Weather plugin.
 
 #### Custom Icon Naming
 
@@ -34,7 +34,7 @@ that you want to use--a sun for example--and give it a name followed by "+.png".
 to be a PNG graphic file. Name it thusly: `weather+.png`
 
 You don't have to use "weather", but you should use something appropriate that you will recognize. 
-"WUnderground+.png" is an excellent choice. ("Bob+.png" will work, but seems odd...) This will be 
+"Fantastic Weather+.png" is an excellent choice. ("Bob+.png" will work, but seems odd...) This will be 
 the default image that is displayed when no other image file matches the weather. All other daytime 
 (and All Day) icon names use the following format:
 
@@ -65,11 +65,11 @@ Images should be stored in the following directory (note that X represents the I
 
 There is a full icon set available via the Indigo File Library. [It's located here](http://forums.indigodomo.com/viewtopic.php?f=149&t=13865).
 
-Weather Underground provides several sets of icons that you can use if you wish. [It's located here](http://www.wunderground.com/weather/api/d/docs?d=resources/icon-sets).
+Weather Underground provides several sets of icons that you can use if you wish. [It's located here](http://www.Fantastic Weather.com/weather/api/d/docs?d=resources/icon-sets).
 
 The complete list of condition and forecast phrases that Weather Underground may provide [is located here]( 
-http://www.wunderground.com/weather/api/d/docs?d=resources/phrase-glossary). Note that the 
-WUnderground plugin does not use all of these values. Presently, it uses Wind Direction, Current 
+http://www.Fantastic Weather.com/weather/api/d/docs?d=resources/phrase-glossary). Note that the 
+Fantastic Weather plugin does not use all of these values. Presently, it uses Wind Direction, Current 
 Condition and Forecast values.
 
 You can find lots of icons online that are free to use (I use icons from the Icon Archive)

@@ -1,11 +1,11 @@
-In addition to the standard plugin menu items, the Wunderground 7 plugin 
+In addition to the standard plugin menu items, the Fantastic Weather plugin 
 also provides:
 
 ![Plugin Menu Items](img/img_pluginMenuItems.png)
 
-- *Enable/Disable All WU Devices*  
+- *Enable/Disable All FW Devices*  
 Selecting either of these two menu items will turn communication on or off 
-for all Wunderground 7 devices at once. This is useful when trying to 
+for all Fantastic Weather devices at once. This is useful when trying to 
 isolate problems. For example, making it easier to disable all devices 
 and then re-enable them one-by-one.
 
@@ -20,7 +20,7 @@ for each weather location.
 Use this function to write a full copy of the WU API weather data to a 
 file. Selecting this option will reach out to WU’s servers, and the 
 resulting JSON data will be written to the following location:  
-`/Library/Application Support/Perceptive Automation/Indigo 6/Logs/YYYY-MM-DD Wunderground.txt`.  
+`/Library/Application Support/Perceptive Automation/Indigo 7/Logs/YYYY-MM-DD Wunderground.txt`.  
 This facility will likely not be needed very often, but can help in 
 tracking down bugs. Selecting this function will not affect the timing 
 of the next scheduled data refresh cycle, but it will count as a call 
