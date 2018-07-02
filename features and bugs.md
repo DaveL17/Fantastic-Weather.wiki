@@ -1,6 +1,6 @@
 The best way to request features and to report undocumented features (bugs) is via the Indigo Forums. An 
 alternative is to send me a Private Message via the Indigo Forums—which is, in fact, the preferred way if 
-your debug output contains sensitive information like your username, password and user email address. 
+your debug output contains sensitive information like your username, password, API key or email address.
 When reporting bugs, it's best to include the following information:
 
 1) What version of the plugin you’re using,

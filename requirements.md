@@ -9,7 +9,7 @@ versions of the resources listed below,
 | Python | the plugin requires v2.7. |
 
 #### Framework
-The framework of the entire pluginEnvironment as it relates to Indigo is very 
+The framework of the entire plugin environment as it relates to Indigo is very 
 straightforward. Indigo talks through the plugin to the Dark Sky servers 
 which return formatted JSON data pertaining to individual geographic 
 locations. Communication is bi-directional, and presently happens through 
