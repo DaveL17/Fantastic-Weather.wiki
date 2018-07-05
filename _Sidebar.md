@@ -6,7 +6,7 @@
 [devices](https://github.com/DaveL17/Fantastic-Weather/wiki/devices)  
 [download](https://github.com/DaveL17/Fantastic-Weather/releases)  
 [feature requests](https://github.com/DaveL17/Fantastic-Weather/wiki/features_and_bugs)  
-[forum](http://forums.indigodomo.com/viewforum.php?f=149)  
+[forum](https://forums.indigodomo.com/viewforum.php?f=285)  
 [faqs](https://github.com/DaveL17/Fantastic-Weather/wiki/frequently_asked_questions)  
 [installation](https://github.com/DaveL17/Fantastic-Weather/wiki/installation)  
 [menu items](https://github.com/DaveL17/Fantastic-Weather/wiki/menu_items)  
