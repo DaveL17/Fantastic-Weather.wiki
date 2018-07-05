@@ -1,9 +1,7 @@
 In addition to the standard plugin menu items, the Fantastic Weather plugin 
 also provides:
 
-![Plugin Menu Items](img/img_pluginMenuItems.png)
-
-- *Enable/Disable All Dark Sky Devices*  
+- *Enable/Disable All Fantastic Weather Devices*  
 Selecting either of these two menu items will turn communication on or off 
 for all Fantastic Weather devices at once. This is useful when trying to 
 isolate problems. For example, making it easier to disable all devices 
@@ -14,7 +12,7 @@ Use this function to check for plugin updates manually. This option does
 not require you to enable email notification on the Plugin Configuration 
 menu or have email features turned on within Indigo. The results of 
 this check will be printed to the Indigo log. This feature does not require
-a call to the Dark Sky API.
+a call to the Fantastic Weather API.
 
 - *Refresh Data Now*  
 Use this function to initiate a weather data refresh cycle immediately. 
