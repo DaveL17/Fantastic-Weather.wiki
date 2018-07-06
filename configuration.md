@@ -63,14 +63,14 @@ plugin does not send messages on its own or collect any information about
 usage. All personal information is stored on the user’s machine.
 
 - *Debugging*  
-If things aren’t working the way that you expect them to, 
+If things aren't working the way that you expect them to, 
 turning on the debugging facility within the plugin can help 
 us isolate the cause, and the output is tremendously useful 
 when reporting bugs. There are five levels of debug 
 logging messages:  
   - **Debugging Messages** - step by step plugin logging.
   - **Informational Messages** - Useful information about plugin health.
-  - **Warning Messages** - Typcially temporary conditions.
+  - **Warning Messages** - Typically temporary conditions.
   - **Error Messages** - Conditions you might want to address.
   - **Critical Errors Only** - errors that should probably be reported.
 

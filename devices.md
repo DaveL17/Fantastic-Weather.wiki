@@ -22,7 +22,7 @@ Display Units and Severe Weather Alerts.
 ![Daily Device Configuration Dialog](img/img_dailyConfigDialog.png)
 - *Daily Forecast*  
 The Daily Forecast Device is much like the Hourly Forecast 
-Device. The Daily Forecast Device displays forecast data forthe next 
+Device. The Daily Forecast Device displays forecast data for the next 
 8 days. In this context, Day 1 is typically today 
 and Day 2 is tomorrow. However, at some point throughout the day, we’re 
 no longer interested in the forecast for today, in which case Day 1 
