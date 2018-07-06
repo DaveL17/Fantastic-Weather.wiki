@@ -7,10 +7,10 @@ the most excellent Dark Sky company (or run the risk of misusing a trademark.)
   That the acronym 'FUWU' might also stand for something else is entirely
 coincidental.
 
-***Why hasn't my API counter reset for today?***  
+***Why doesn't my API call counter reset at midnight?***  
   Dark Sky resets the API counter at midnight UTC. Because the plugin
 obtains the current call count directly from Dark Sky, the call counter 
-will not be reset until the first successful API call of the "new day".
+won't be reset until the first successful API call of the "new day".
 
 ***What does UTC mean?***  
   UTC stands for 

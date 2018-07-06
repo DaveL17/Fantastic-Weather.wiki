@@ -10,7 +10,7 @@ the appropriate device type, you should select Edit Device Settings…
 Selecting the Edit Device Settings… button will cause the device’s 
 custom-tailored configuration dialog to appear. The available options 
 will vary based on the type of device selected. The following devices 
-are presently supported within the Fantastic Weather Plugin
+are presently supported within the Fantastic Weather Plugin:
 
 ![Weather Device Configuration Dialog](img/img_weatherConfigDialog.png)
 - *Weather*  
@@ -30,16 +30,21 @@ becomes tomorrow. Nonetheless, each is managed internally by Dark Sky, so we
 needn’t worry about that. Like the Hourly Forecast Device, the Daily 
 Forecast devices maintains data about temperature, humidity, wind, 
 precipitation, etc. The location setting controls how the associated 
-data will be sourced. There are additional settings for display units.
+data will be sourced, and there are additional settings for display units. 
+Lastly, if you would like to receive an email each day with a summary of the 
+day's forecast, tick the Receive Email Summary checkbox. You can choose the 
+time that the summary will be sent--this allows you to get the most 
+current data related to the time you expect to read the email each day.
 
 ![Hourly Device Configuration Dialog](img/img_hourlyConfigDialog.png)
 - *Hourly Forecast*  
 The Hourly Forecast Device provides weather forecast 
 information for the next 24 hours. The 24 hour cycle begins with the 
 time the data are downloaded, and proceed forward for 24 1-hour 
-increments. In other words, if the data are downloaded at 16:00, the 
-first observation will be for 17:00 and proceed in 1 hour increments 
-to about 16:00 the following day. The forecast information includes 
+increments. The data begin at the top of the hour when the data are retrieved. 
+In other words, if the data are downloaded at 16:10, the 
+first observation will be for 16:00 and proceed in 1-hour increments 
+for the next 24 hours. The forecast information includes 
 data on forecast conditions, humidity, chance of precipitation, 
 temperatures, and wind (among others.) There are settings for display units.
 
@@ -48,7 +53,8 @@ temperatures, and wind (among others.) There are settings for display units.
 The Astronomy Device provides information on the phase of 
 the moon, sunrise, sunset, and associated values. The location setting 
 controls how the associated data will be sourced. There are also controls for
-display units.
+display units. The moon phase data is precented as a percentage value between 0-1. 
+For example, a value of 100 is a full moon.
 
 ![Astronomy Device Configuration Dialog](img/img_satelliteImageDownloaderConfig.png)
 - *Image Downloader (for satellite imagery)*  
@@ -56,12 +62,12 @@ The Satellite Image Downloader Device is a little bit different from the
 other devices. The purpose of this device is to manage the use of weather 
 radar images in control pages. You might ask yourself, “Self, why would I 
 want to use the Satellite Image Downloader Device?” to which you would 
-answer, “For instances where the image source might not always be 
+answer, “In instances where the image source might not always be 
 available, the control page would then be able to display the last 
-successful downloaded image file.” In other words, to ensure that you 
+successfully downloadeded image file.” In other words, to ensure that you 
 always have a satellite image to display on your weather control page. 
-The location setting controls where the desired image comes from, and the 
-destination location controls where the image will be saved. The user 
-should then link to this image file on the local server using the format 
+The Source Location setting is where the desired image comes from, and the 
+Destination Location controls where the image will be saved. You should then 
+link to this image file on the local server using the format 
 specified in the example dialog text. The construction of the image 
 Destination Location is: `/path/to/image/folder/imagename.png`
