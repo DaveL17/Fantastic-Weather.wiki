@@ -1,4 +1,5 @@
-![Menu Items](img/img_menuItems.png)
+![Menu Items](img/img_menuItems.png)  
+
 In addition to the standard plugin menu items, the Fantastic Weather plugin 
 also provides:
 
@@ -9,25 +10,25 @@ isolate problems. For example, making it easier to disable all devices
 and then re-enable them one-by-one.
 
 - *Check for Plugin Updates*  
-Use this function to check for plugin updates manually. This option does 
+Use this function to manually check for plugin updates. This option does 
 not require you to enable email notification on the Plugin Configuration 
 menu or have email features turned on within Indigo. The results of 
 this check will be printed to the Indigo log. This feature does not require
 a call to the Fantastic Weather API.
 
 - *Refresh Data Now*  
-Use this function to initiate a weather data refresh cycle immediately. 
+Use this function to immediately initiate a weather data refresh cycle. 
 This is essentially equivalent to allowing the plugin to update on its 
 own. Selecting this function will not affect the timing of the next 
-scheduled data refresh cycle, but it will count as a call to the API 
-for each weather location.
+scheduled data refresh cycle, but it requires a call to the API for each 
+weather location.
 
 - *Write Weather Data to File*  
-Use this function to write a full copy of the WU API weather data to a 
-file. Selecting this option will reach out to WU’s servers, and the 
+Use this function to write a full copy of the Dark Sky API data to a log 
+file. Selecting this option will reach out to Dark Sky’s servers, and the 
 resulting JSON data will be written to the following location:  
 `/Library/Application Support/Perceptive Automation/Indigo 7/Logs/YYYY-MM-DD FUWU Plugin.txt`.  
-This facility will likely not be needed very often, but can help in 
+This feature will likely not be needed very often, but can help in 
 tracking down bugs. Selecting this function will not affect the timing 
-of the next scheduled data refresh cycle, but it will count as a call 
-to the API for each weather location.
+of the next scheduled data refresh cycle, but it requires a call to the API 
+for each weather location.

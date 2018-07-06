@@ -11,7 +11,7 @@ OS X or Indigo that might affect the plugin's operation.
 
 #### Framework
 The framework of the entire plugin as it relates to Indigo is very 
-straightforward. Indigo talks through the plugin to the Dark Sky servers 
+straightforward. The plugin communicates with the Dark Sky servers 
 which return formatted JSON data pertaining to individual geographic 
 locations. Communication is bi-directional, and presently happens through 
 routine calls using common Python communication protocols. Plugin users 
