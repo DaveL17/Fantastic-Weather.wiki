@@ -10,8 +10,8 @@ isolate problems. For example, making it easier to disable all devices
 and then re-enable them one-by-one.
 
 - *Check for Plugin Updates*  
-Use this function to manually check for plugin updates. This option does 
-not require you to enable email notification on the Plugin Configuration 
+Use this function to manually check for plugin updates. This option doesn't 
+require you to enable email notification on the Plugin Configuration 
 menu or have email features turned on within Indigo. The results of 
 this check will be printed to the Indigo log. This feature does not require
 a call to the Fantastic Weather API.

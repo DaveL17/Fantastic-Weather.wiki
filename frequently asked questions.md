@@ -10,4 +10,9 @@ coincidental.
 ***Why hasn't my API counter reset for today?***  
   Dark Sky resets the API counter at midnight UTC. Because the plugin
 obtains the current call count directly from Dark Sky, the call counter 
-will not be reset until the first successful API call of the new day.
+will not be reset until the first successful API call of the "new day".
+
+***What does UTC mean?***  
+  UTC stands for 
+[Universal Coordinated Time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time). 
+(the acronym itself is a compromise such that the acronym is the same in all languages.)
