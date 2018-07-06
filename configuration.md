@@ -29,12 +29,15 @@ functionality.
   setting; the Fantastic Weather Plugin does not implement languages on its 
   own—all plugin menus, settings and device states are in English—the setting 
   only affects the data returned.
+  - Units - this setting is added to the API call and determines the data units
+  that Dark Sky will return. For more information about the various settings, see
+  the Dark Sky documentation.
 
 - *Value Display*  
 The value precision settings affect how select information is displayed 
-throughout the Indigo user interface. These settings control the number of 
-decimal places that will be displayed within the Indigo Item List and on 
-Control Pages. There are two settings for temperature values—one for the 
+throughout the Indigo user interface. For example, these settings control the 
+number of decimal places that will be displayed within the Indigo Item List and 
+on Control Pages. There are two settings for temperature values—one for the 
 Indigo Item List and one for the User Interface (UI). Changing these values 
 does not affect the underlying value of the data; it only affects how the 
 data are displayed.
