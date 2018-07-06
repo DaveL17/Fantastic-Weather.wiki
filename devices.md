@@ -53,7 +53,7 @@ temperatures, and wind (among others.) There are settings for display units.
 The Astronomy Device provides information on the phase of 
 the moon, sunrise, sunset, and associated values. The location setting 
 controls how the associated data will be sourced. There are also controls for
-display units. The moon phase data is precented as a percentage value between 0-1. 
+display units. The moon phase data is presented as a percentage value between 0-1. 
 For example, a value of 100 is a full moon.
 
 ![Astronomy Device Configuration Dialog](img/img_satelliteImageDownloaderConfig.png)
@@ -64,7 +64,7 @@ radar images in control pages. You might ask yourself, “Self, why would I
 want to use the Satellite Image Downloader Device?” to which you would 
 answer, “In instances where the image source might not always be 
 available, the control page would then be able to display the last 
-successfully downloadeded image file.” In other words, to ensure that you 
+successfully downloaded image file.” In other words, to ensure that you 
 always have a satellite image to display on your weather control page. 
 The Source Location setting is where the desired image comes from, and the 
 Destination Location controls where the image will be saved. You should then 
