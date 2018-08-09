@@ -16,3 +16,12 @@ won't be reset until the first successful API call of the "new day".
   UTC stands for 
 [Universal Coordinated Time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time). 
 (the acronym itself is a compromise such that the acronym is the same in all languages.)
+
+***How does Dark Sky determine the value for the icon property on daily data points?***  
+Dark Sky's system is presently very simple: it finds the “worst” weather condition 
+that will happen during the day (4AM to 4AM), and uses the icon for it. The only 
+case where a daily icon will show a *-night value is partly-cloudy-night, and this 
+is done to match the daily summary text. They say they have intentions to  change 
+this behavior, because it is confusing. In the meantime, you can assume that  if 
+partly-cloudy-night is the worst weather condition that was found, that it was clear 
+during the day. So you can just treat partly-cloudy-night as an alias for clear-day.
