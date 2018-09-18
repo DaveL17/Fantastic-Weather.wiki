@@ -28,7 +28,7 @@ and Day 2 is tomorrow. However, at some point throughout the day, we’re
 no longer interested in the forecast for today, in which case Day 1 
 becomes tomorrow. Nonetheless, each is managed internally by Dark Sky, so we 
 needn’t worry about that. Like the Hourly Forecast Device, the Daily 
-Forecast devices maintains data about temperature, humidity, wind, 
+Forecast device maintains data about temperature, humidity, wind, 
 precipitation, etc. The location setting controls how the associated 
 data will be sourced, and there are additional settings for display units. 
 Lastly, if you would like to receive an email each day with a summary of the 
@@ -53,7 +53,7 @@ temperatures, and wind (among others.) There are settings for display units.
 The Astronomy Device provides information on the phase of 
 the moon, sunrise, sunset, and associated values. The location setting 
 controls how the associated data will be sourced. There are also controls for
-display units. The moon phase data is presented as a percentage value between 0-1. 
+display units. The moon phase data is presented as a percentage value between 0-100. 
 For example, a value of 100 is a full moon.
 
 ![Astronomy Device Configuration Dialog](img/img_satelliteImageDownloaderConfig.png)
