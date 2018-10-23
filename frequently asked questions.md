@@ -25,3 +25,21 @@ is done to match the daily summary text. They say they have intentions to  chang
 this behavior, because it is confusing. In the meantime, you can assume that  if 
 partly-cloudy-night is the worst weather condition that was found, that it was clear 
 during the day. So you can just treat partly-cloudy-night as an alias for clear-day.
+
+***What's with the moonPhase Data?***  
+Dark Sky presents the moon phase in terms of the fractional part of the lunation 
+number during the given day. The ranges in between these represent waxing 
+crescent, waxing gibbous, waning gibbous, and waning crescent moons, 
+respectively.)
+
+| lunation | phase              |
+|----------|--------------------|
+| 0.00     | new moon           |
+|          | waxing crescent    |
+| 0.25     | first quarter moon |
+|          | waxing gibbous     |
+| 0.50     | full moon          |
+|          | waning gibbous     |
+| 0.75     | last quarter moon  |
+|          | waning crescent    |
+
