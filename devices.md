@@ -16,8 +16,11 @@ are presently supported within the Fantastic Weather Plugin:
 - *Weather*  
 The Weather Device is probably the most common type of 
 device that you will use within the plugin. The location setting controls 
-how the associated data will be sourced. There are additional settings for 
-Display Units and Severe Weather Alerts.
+how the associated data will be sourced. The Timezone setting determines 
+whether certain time-based properties are set by the local timezone (Indigo 
+Server time) or the location timezone (the timezone of the location being 
+monitored). There are additional settings for Display Units and Severe 
+Weather Alerts.
 
 ![Daily Device Configuration Dialog](img/img_dailyConfigDialog.png)
 - *Daily Forecast*  
@@ -34,7 +37,8 @@ data will be sourced, and there are additional settings for display units.
 Lastly, if you would like to receive an email each day with a summary of the 
 day's forecast, tick the Receive Email Summary checkbox. You can choose the 
 time that the summary will be sent--this allows you to get the most 
-current data related to the time you expect to read the email each day.
+current data related to the time you expect to read the email each day. There
+is no timezone setting for the daily weather device type.
 
 ![Hourly Device Configuration Dialog](img/img_hourlyConfigDialog.png)
 - *Hourly Forecast*  
@@ -46,7 +50,10 @@ In other words, if the data are downloaded at 16:10, the
 first observation will be for 16:00 and proceed in 1-hour increments 
 for the next 24 hours. The forecast information includes 
 data on forecast conditions, humidity, chance of precipitation, 
-temperatures, and wind (among others.) There are settings for display units.
+temperatures, and wind (among others.) The Timezone setting determines 
+whether certain time-based properties are set by the local timezone (Indigo 
+Server time) or the location timezone (the timezone of the location being 
+monitored). There are settings for display units.
 
 ![Astronomy Device Configuration Dialog](img/img_astronomyConfigDialog.png)
 - *Astronomy*  
@@ -54,9 +61,12 @@ The Astronomy Device provides information on the phase of
 the moon, sunrise, sunset, and associated values. The location setting 
 controls how the associated data will be sourced. There are also controls for
 display units. The moon phase data is presented as a percentage value between 0-100. 
-For example, a value of 100 is a full moon.
+For example, a value of 100 is a full moon. The Timezone setting determines 
+whether certain time-based properties are set by the local timezone (Indigo 
+Server time) or the location timezone (the timezone of the location being 
+monitored).
 
-![Astronomy Device Configuration Dialog](img/img_satelliteImageDownloaderConfig.png)
+![Image Downloader Configuration Dialog](img/img_satelliteImageDownloaderConfig.png)
 - *Image Downloader (for satellite imagery)*  
 The Satellite Image Downloader Device is a little bit different from the 
 other devices. The purpose of this device is to manage the use of weather 
