@@ -12,7 +12,7 @@ custom-tailored configuration dialog to appear. The available options
 will vary based on the type of device selected. The following devices 
 are presently supported within the Fantastic Weather Plugin:
 
-![Weather Device Configuration Dialog](img/img_weatherConfigDialog.png)
+![Weather Device Configuration Dialog](img/img_weather_config_dialog.png)
 - *Weather*  
 The Weather Device is probably the most common type of 
 device that you will use within the plugin. The location setting controls 
@@ -22,7 +22,7 @@ Server time) or the location timezone (the timezone of the location being
 monitored). There are additional settings for Display Units and Severe 
 Weather Alerts.
 
-![Daily Device Configuration Dialog](img/img_dailyConfigDialog.png)
+![Daily Device Configuration Dialog](img/img_daily_config_dialog.png)
 - *Daily Forecast*  
 The Daily Forecast Device is much like the Hourly Forecast 
 Device. The Daily Forecast Device displays forecast data for the next 
@@ -40,7 +40,7 @@ time that the summary will be sent--this allows you to get the most
 current data related to the time you expect to read the email each day. There
 is no timezone setting for the daily weather device type.
 
-![Hourly Device Configuration Dialog](img/img_hourlyConfigDialog.png)
+![Hourly Device Configuration Dialog](img/img_hourly_config_dialog.png)
 - *Hourly Forecast*  
 The Hourly Forecast Device provides weather forecast 
 information for the next 24 hours. The 24 hour cycle begins with the 
@@ -55,7 +55,7 @@ whether certain time-based properties are set by the local timezone (Indigo
 Server time) or the location timezone (the timezone of the location being 
 monitored). There are settings for display units.
 
-![Astronomy Device Configuration Dialog](img/img_astronomyConfigDialog.png)
+![Astronomy Device Configuration Dialog](img/img_astronomy_config_dialog.png)
 - *Astronomy*  
 The Astronomy Device provides information on the phase of 
 the moon, sunrise, sunset, and associated values. The location setting 
@@ -66,7 +66,7 @@ whether certain time-based properties are set by the local timezone (Indigo
 Server time) or the location timezone (the timezone of the location being 
 monitored).
 
-![Image Downloader Configuration Dialog](img/img_satelliteImageDownloaderConfig.png)
+![Image Downloader Configuration Dialog](img/img_satellite_image_downloader_config.png)
 - *Image Downloader (for satellite imagery)*  
 The Satellite Image Downloader Device is a little bit different from the 
 other devices. The purpose of this device is to manage the use of weather 

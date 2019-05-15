@@ -4,7 +4,7 @@ Plugin Settings, Download Settings, Value Precision  Settings, Alert Logging
 Settings, Update Notification Settings, and Debug Settings. Let’s look at 
 each of these in turn.
 
-![Plugin Configuration Dialog](img/img_pluginConfigDialog.png)
+![Plugin Configuration Dialog](img/img_plugin_config_dialog.png)
 
 - *Plugin Settings*  
 Fantastic Weather Plugin Settings control the main aspects of plugin 

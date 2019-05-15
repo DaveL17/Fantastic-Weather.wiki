@@ -1,4 +1,4 @@
-![Menu Items](img/img_menuItems.png)  
+![Menu Items](img/img_menu_items.png)  
 
 In addition to the standard plugin menu items, the Fantastic Weather plugin 
 also provides:
