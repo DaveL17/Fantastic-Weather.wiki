@@ -25,7 +25,6 @@ replacing hyphens with underscores (so `clear-day` becomes `clear_day`).
 - snow  
 - wind  
 
-
 Dark Sky provides links to a couple sets of icons that you can use if you 
 wish. [located here](https://darksky.net/dev/docs/faq).
 
@@ -34,6 +33,7 @@ provide [is located here](https://darksky.net/dev/docs#api-request-types).
 
 You can also find lots of icons online that are free to use. 
 - I use [these icons](img/weather_icon_archive.zip) for my setup.
+- [Icon Contribution](img/dark_sky_ckeyes888.zip) from forum user ckeyes888.
 - [Icon Contribution](img/dark_sky_norcoscia.zip) from forum user norcoscia.
 
 For more information on Indigo Image naming conventions, see the 
