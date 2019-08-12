@@ -32,7 +32,9 @@ wish. [located here](https://darksky.net/dev/docs/faq).
 The complete list of condition and forecast phrases that Dark Sky may 
 provide [is located here](https://darksky.net/dev/docs#api-request-types). 
 
-You can also find lots of icons online that are free to use. I use [these icons](img/weather_icon_archive.zip) for my setup
+You can also find lots of icons online that are free to use. 
+- I use [these icons](img/weather_icon_archive.zip) for my setup.
+- [Icon Contribution](img/dark_sky_norcoscia.zip) from forum user norcoscia.
 
 For more information on Indigo Image naming conventions, see the 
 [Indigo Image Heuristics Wiki Page](http://wiki.indigodomo.com/doku.php?id=cp_custom_images).
