@@ -60,11 +60,14 @@ monitored). There are settings for display units.
 The Astronomy Device provides information on the phase of 
 the moon, sunrise, sunset, and associated values. The location setting 
 controls how the associated data will be sourced. There are also controls for
-display units. The moon phase data is presented as a percentage value between 0-100. 
-For example, a value of 100 is a full moon. The Timezone setting determines 
-whether certain time-based properties are set by the local timezone (Indigo 
-Server time) or the location timezone (the timezone of the location being 
-monitored).
+display units. The moon phase data is presented as a factor of the fractional 
+part of the lunation number during the given day: a value of 0 corresponds to 
+a new moon, 25 to a first quarter moon, 50 to a full moon, and 75 to a 
+last quarter moon. (The ranges in between these represent waxing crescent, 
+waxing gibbous, waning gibbous, and waning crescent moons, respectively.) The 
+Timezone setting determines whether certain time-based properties are set by 
+the local timezone (Indigo Server time) or the location timezone (the 
+timezone of the location being monitored).
 
 ![Image Downloader Configuration Dialog](img/img_satellite_image_downloader_config.png)
 - *Image Downloader (for satellite imagery)*  

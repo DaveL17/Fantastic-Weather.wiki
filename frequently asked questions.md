@@ -34,12 +34,12 @@ respectively.)
 
 | lunation   | phase              |
 |:----------:|--------------------|
-| 0.00       | new moon           |
+| 0.0        | new moon           |
 |            | waxing crescent    |
-| 0.25       | first quarter moon |
+| 25.0       | first quarter moon |
 |            | waxing gibbous     |
-| 0.50       | full moon          |
+| 50.0       | full moon          |
 |            | waning gibbous     |
-| 0.75       | last quarter moon  |
+| 75.0       | last quarter moon  |
 |            | waning crescent    |
 
