@@ -34,12 +34,19 @@ respectively.)
 
 | lunation   | phase              |
 |:----------:|--------------------|
-| 0.0        | new moon           |
+| 0.00       | new moon           |
 |            | waxing crescent    |
-| 25.0       | first quarter moon |
+| 0.25       | first quarter moon |
 |            | waxing gibbous     |
-| 50.0       | full moon          |
+| 0.50       | full moon          |
 |            | waning gibbous     |
-| 75.0       | last quarter moon  |
+| 0.75       | last quarter moon  |
 |            | waning crescent    |
 
+There are three device states that can be used which relate to the moon
+phase data:
+- moonPhase (float)
+- moonPhaseIcon (integer) - use this value for displaying custom control page
+images. The value will always be an integer which should work best with Indigo's
+image selection heuristics.
+- moonPhaseName (string) - The text-based representation from the table above.
