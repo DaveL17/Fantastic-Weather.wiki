@@ -5,9 +5,10 @@ OS X or Indigo that might affect the plugin's operation.
 
 | Resource | Version|
 |:---:|---|
-| Indigo | The plugin requires Indigo 7.<br>The plugin is not compatible with prior versions of Indigo. |
+| Indigo   | The plugin requires Indigo 7. It is not compatible with prior versions of Indigo. |
 | Internet | The plugin requires Internet access.
-| Python | The plugin requires v2.7. |
+| Mac OS X | High Sierra (10.13) or later. |
+| Python   | The plugin requires v2.7. |
 
 #### Framework
 The framework of the entire plugin as it relates to Indigo is very 
