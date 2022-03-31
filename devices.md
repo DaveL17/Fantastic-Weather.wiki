@@ -35,7 +35,7 @@
   precipitation, etc. The location setting controls how the associated 
   data will be sourced, and there are additional settings for display units. 
   Lastly, if you would like to receive an email each day with a summary of the 
-  day's forecast, tick the Receive Email Summary checkbox. You can choose the 
+  day's forecast, tick the "Receive Email Summary" checkbox. You can choose the 
   time that the summary will be sent--this allows you to get the most 
   current data related to the time you expect to read the email each day. There
   is no timezone setting for the daily weather device type.

@@ -1,7 +1,7 @@
 ### Using Custom Control Page Images with the Fantastic Weather Plugin
 
   The Dark Sky API provides a facility to use weather-based icons on 
-  control pages and it provides several icon values that are designed to help 
+  control pages, and it provides several icon values that are designed to help 
   with displaying weather-based information. The plugin provides these values 
   for the Weather, Hourly and Daily devices. The Weather device also provides 
   many additional values that are formatted specifically for display in Indigo. 

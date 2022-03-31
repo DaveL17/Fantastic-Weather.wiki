@@ -30,18 +30,18 @@
   Dark Sky presents the moon phase in terms of the fractional part of the lunation 
   number during the given day. The ranges in between these represent waxing 
   crescent, waxing gibbous, waning gibbous, and waning crescent moons, 
-  respectively.)
+  respectively.
   
-  | lunation   | phase              |
-  |:----------:|--------------------|
-  | 0.00       | new moon           |
-  |            | waxing crescent    |
-  | 0.25       | first quarter moon |
-  |            | waxing gibbous     |
-  | 0.50       | full moon          |
-  |            | waning gibbous     |
-  | 0.75       | last quarter moon  |
-  |            | waning crescent    |
+| lunation | phase              |
+|:--------:|--------------------|
+|   0.00   | new moon           |
+|          | waxing crescent    |
+|   0.25   | first quarter moon |
+|          | waxing gibbous     |
+|   0.50   | full moon          |
+|          | waning gibbous     |
+|   0.75   | last quarter moon  |
+|          | waning crescent    |
   
   There are three device states that can be used which relate to the moon
   phase data:  

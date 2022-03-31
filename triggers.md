@@ -12,7 +12,7 @@
   First, create a variable called "FW_Site_Alert" and set the initial value of the variable as false. 
   Next, create a new Severe Weather Alert trigger and select the location to monitor. Set a condition to 
   only fire the trigger when the variable FW_Site_Alert is false. Then, under actions, make the first 
-  action a Modify Variable action that sets the FW_Site_Alert variable to true. This way, your trigger 
+  action a "Modify Variable" action that sets the FW_Site_Alert variable to true. This way, your trigger 
   will fire the first time your weather site goes offline and then will not fire again until you reset 
   the value of the FW_Site_Alert variable to false. Then, enter any other actions that you want the 
   trigger to take when a weather location reports an alert. For example, you could send a notification 
@@ -45,7 +45,7 @@
   Next, create a new Weather Location Offline trigger and enter (1) the number of minutes to wait before 
   considering a site to be offline (the default is an hour), and (2) the location to monitor. Set a 
   condition to only fire the trigger when the variable FW_Site_Offline is false. Then, under actions, 
-  make the first action a Modify Variable action that sets the FW_Site_Offline variable to true. This 
+  make the first action a "Modify Variable" action that sets the FW_Site_Offline variable to true. This 
   way, your trigger will fire the first time your weather site goes offline and then will not fire again 
   until you reset the value of the FW_Site_Offline variable to false. Then, enter any other actions that 
   you want the trigger to take when a weather location goes offline. For example, you could send a 
