@@ -38,7 +38,10 @@
   day's forecast, tick the "Receive Email Summary" checkbox. You can choose the 
   time that the summary will be sent--this allows you to get the most 
   current data related to the time you expect to read the email each day. There
-  is no timezone setting for the daily weather device type.
+  is no timezone setting for the daily weather device type. The optional 
+  "Site Name" field lets you label the location for a device--useful if you 
+  have more than one Daily Forecast device--and, when filled in, its value is 
+  displayed at the top of that device's forecast summary email.
 
 ![Hourly Device Configuration Dialog](img/img_hourly_config_dialog.png)
 ### Hourly Forecast
