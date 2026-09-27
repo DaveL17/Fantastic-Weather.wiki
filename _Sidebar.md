@@ -14,5 +14,4 @@
 [requirements](https://github.com/DaveL17/Fantastic-Weather/wiki/requirements)  
 [scripting](https://github.com/DaveL17/Fantastic-Weather/wiki/scripting)  
 [triggers](https://github.com/DaveL17/Fantastic-Weather/wiki/triggers)  
-[testimonials](https://github.com/DaveL17/Fantastic-Weather/wiki/testimonials)  
 [tutorials](https://github.com/DaveL17/Fantastic-Weather/wiki/tutorials)  
