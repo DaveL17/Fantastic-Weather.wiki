@@ -43,6 +43,16 @@
   have more than one Daily Forecast device--and, when filled in, its value is 
   displayed at the top of that device's forecast summary email.
 
+  The email's High and Low rows also show the time each temperature is 
+  expected to occur. The same times are available for each forecast day from 
+  the `temperatureHighTime` and `temperatureLowTime` device states (for 
+  example, `d01_temperatureHighTime`). These times use the timezone of the 
+  forecast location and the plugin's time format setting. The high is the 
+  daytime high (6:01 am to 6:00 pm) and the low is the overnight low that 
+  follows it (6:01 pm to 6:00 am), so the low can occur on the following 
+  morning. When it does, the email adds "tomorrow" to the time; the device 
+  state shows only the time.
+
 ![Hourly Device Configuration Dialog](img/img_hourly_config_dialog.png)
 ### Hourly Forecast
   The Hourly Forecast Device provides weather forecast 
