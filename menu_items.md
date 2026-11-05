@@ -24,8 +24,8 @@
   weather location.
 
 #### Write Weather Data to File
-  Use this function to write a full copy of the Dark Sky API data to a log 
-  file. Selecting this option will reach out to Dark Sky’s servers, and the 
+  Use this function to write a full copy of the Pirate Weather API data to a log 
+  file. Selecting this option will reach out to Pirate Weather’s servers, and the 
   resulting JSON data will be written to the following location:
 
     /Library/Application Support/Perceptive Automation/Indigo 7/Logs/YYYY-MM-DD FUWU Plugin.txt

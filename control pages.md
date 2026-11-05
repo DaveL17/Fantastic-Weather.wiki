@@ -1,15 +1,15 @@
 ### Using Custom Control Page Images with the Fantastic Weather Plugin
 
-  The Dark Sky API provides a facility to use weather-based icons on 
+  The Pirate Weather API provides a facility to use weather-based icons on 
   control pages, and it provides several icon values that are designed to help 
   with displaying weather-based information. The plugin provides these values 
   for the Weather, Hourly and Daily devices. The Weather device also provides 
   many additional values that are formatted specifically for display in Indigo. 
-  These values are not provided by Dark Sky, and will not be found in the API 
+  These values are not provided by Pirate Weather, and will not be found in the API 
   data.  
 
 #### Icon Naming Convention
-  The Dark Sky API provides the following names for icons. The plugin changes
+  The Pirate Weather API provides the following names for icons. The plugin changes
   the icon name slightly to conform to Indigo's image naming heuristics by 
   replacing hyphens with underscores (so `clear-day` becomes `clear_day`).
   - clear_day  
@@ -21,13 +21,11 @@
   - rain  
   - sleet  
   - snow  
+  - thunderstorm  
   - wind  
 
-  Dark Sky provides links to a couple sets of icons that you can use if you 
-  wish. [located here](https://darksky.net/dev/docs/faq).
-
-  The complete list of condition and forecast phrases that Dark Sky may 
-  provide [is located here](https://darksky.net/dev/docs#api-request-types). 
+  The complete list of condition and forecast phrases that Pirate Weather may 
+  provide [is located here](https://github.com/Pirate-Weather/translations?tab=readme-ov-file#appendix-a-pirate-weather-summary-format). 
 
   You can also find lots of icons online that are free to use. 
   - I use [these icons](img/weather_icon_archive.zip) for my setup.

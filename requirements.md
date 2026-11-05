@@ -12,12 +12,12 @@
 
 #### Framework
   The framework of the entire plugin as it relates to Indigo is very 
-  straightforward. The plugin communicates with the Dark Sky servers 
+  straightforward. The plugin communicates with the Pirate Weather servers 
   which return formatted JSON data pertaining to individual geographic 
   locations. Communication is bidirectional, and presently happens through 
   routine calls using common Python communication protocols. Plugin users 
   choose a predefined polling interval through a plugin configuration 
-  setting, the plugin reaches out to the Dark Sky servers and requests data, 
+  setting, the plugin reaches out to the Pirate Weather servers and requests data, 
   interprets the results and passes the results back to user-defined Fantastic 
   Weather devices (Indigo Custom Devices.)
 

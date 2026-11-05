@@ -29,7 +29,7 @@
   8 days. In this context, Day 1 is typically today 
   and Day 2 is tomorrow. However, at some point throughout the day, we’re 
   no longer interested in the forecast for today, in which case Day 1 
-  becomes tomorrow. Nonetheless, each is managed internally by Dark Sky, so we 
+  becomes tomorrow. Nonetheless, each is managed internally by Pirate Weather, so we 
   needn’t worry about that. Like the Hourly Forecast Device, the Daily 
   Forecast device maintains data about temperature, humidity, wind, 
   precipitation, etc. The location setting controls how the associated 

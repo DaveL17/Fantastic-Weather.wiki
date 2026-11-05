@@ -8,26 +8,24 @@
   coincidental.
 
 ### Why doesn't my API call counter reset at midnight?  
-  Dark Sky resets the API counter at midnight UTC. Because the plugin
-  obtains the current call count directly from Dark Sky, the call counter 
-  won't be reset until the first successful API call of the "new day".
+  Pirate Weather counts API calls by the month rather than by the day. Because 
+  the plugin obtains the current call count directly from Pirate Weather, the 
+  call counter shows the number of calls for the month and won't reset at midnight.
 
 ### What does UTC mean?  
   UTC stands for 
   [Universal Coordinated Time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time). 
   (the acronym itself is a compromise such that the acronym is the same in all languages.)
 
-### How does Dark Sky determine the value for the icon property on daily data points?
-  Dark Sky's system is presently very simple: it finds the “worst” weather condition 
-  that will happen during the day (4AM to 4AM), and uses the icon for it. The only 
-  case where a daily icon will show a *-night value is partly-cloudy-night, and this 
-  is done to match the daily summary text. They say they have intentions to  change 
-  this behavior, because it is confusing. In the meantime, you can assume that  if 
-  partly-cloudy-night is the worst weather condition that was found, that it was clear 
-  during the day. So you can just treat partly-cloudy-night as an alias for clear-day.
+### How does Pirate Weather determine the value for the icon property on daily data points?
+  Pirate Weather considers the day as a whole (4AM to 4AM local time). The icon 
+  will generally be whichever condition comes first, so if the morning is foggy 
+  and the evening is windy, the fog icon will be shown. Cloud cover icons are only 
+  shown when no other conditions are forecast for the day. The complete rules are 
+  in the [Pirate Weather documentation](https://docs.pirateweather.net/en/latest/API/data-blocks/).
 
 ### What's with the moonPhase Data?  
-  Dark Sky presents the moon phase in terms of the fractional part of the lunation 
+  Pirate Weather presents the moon phase in terms of the fractional part of the lunation 
   number during the given day. The ranges in between these represent waxing 
   crescent, waxing gibbous, waning gibbous, and waning crescent moons, 
   respectively.

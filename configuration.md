@@ -10,15 +10,16 @@
   Fantastic Weather Plugin Settings control the main aspects of plugin 
   functionality. 
   #### API Key
-  The API key is obtained from Dark Sky directly, through its 
+  The API key is obtained from Pirate Weather directly, through its 
   developer portal. Users must obtain their own key, and enter it into the 
   API Key textfield. 
   #### Daily Limit
   Enter the daily limit for API calls. The plugin will not
-  exceed this limit. (More on that later.) I strongly encourage users of 
-  the plugin to subscribe to Dark Sky's API service. This subscription fee is 
-  quite nominal and will keep the user's account from being locked if the 
-  API limit is somehow exceeded.
+  exceed this limit. (More on that later.) Note that Pirate Weather's quotas 
+  are monthly rather than daily, and calls may be refused once an API key 
+  reaches its quota for the month. See 
+  [Pirate Weather's plans](https://pirate-weather.apiable.io/products/weatherdata/plans) 
+  for current limits.
   #### Last Successful Poll
   This read-only value displays the time and date of
   the last successful poll.
@@ -26,11 +27,11 @@
   This read-only value displays the time and date of the
   next schedule data call.
   #### API Calls Today
-  This read-only value shows the number of calls to the API
-  today. The value is reset at midnight UTC.
+  Despite its name, this read-only value shows the number of calls your API key 
+  has made this month, as reported by Pirate Weather.
   #### Call Interval
   This setting controls how often the plugin reaches out to
-  the Dark Sky service for new data. The value is in minutes.
+  the Pirate Weather service for new data. The value is in minutes.
   #### Language
   Select the preferred language setting. Language is an API 
   setting; the Fantastic Weather Plugin does not implement languages on its 
@@ -38,8 +39,8 @@
   only affects the data returned.
   #### Units
   This setting is added to the API call and determines the data units
-  that Dark Sky will return. For more information about the various settings, see
-  the Dark Sky documentation.
+  that Pirate Weather will return. For more information about the various settings, see
+  the [Pirate Weather documentation](https://docs.pirateweather.net/en/latest/API/).
 
 ### Value Display  
   The value precision settings affect how select information is displayed 
