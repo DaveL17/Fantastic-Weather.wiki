@@ -26,9 +26,9 @@
   #### Next Scheduled Poll
   This read-only value displays the time and date of the
   next schedule data call.
-  #### API Calls Today
-  Despite its name, this read-only value shows the number of calls your API key 
-  has made this month, as reported by Pirate Weather.
+  #### API Calls This Month
+  This read-only value shows the number of calls your API key has made this 
+  month, as reported by Pirate Weather.
   #### Call Interval
   This setting controls how often the plugin reaches out to
   the Pirate Weather service for new data. The value is in minutes.
